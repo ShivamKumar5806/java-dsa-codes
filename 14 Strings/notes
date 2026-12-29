@@ -1,0 +1,2 @@
+Strings are immuteable means Strings value are not changed in java
+after creation if you will change then a new string creat but old string is not change.
